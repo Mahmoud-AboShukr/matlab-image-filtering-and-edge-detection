@@ -4,7 +4,7 @@ This repository presents a MATLAB project on **classical image filtering and edg
 
 The project combines analytical filter construction with practical image experiments on standard MATLAB images, making it a strong foundational project for digital image processing and computer vision portfolios.
 
-## Project Overview
+## Overview
 
 The workflow explores several core topics in image processing:
 
@@ -148,21 +148,3 @@ Typical outputs include:
 - filtering comparisons for several kernel sizes,
 - SNR comparison tables,
 - montage figures for side-by-side denoising analysis.
-
-## Notes
-
-- This project is best presented as a **classical image filtering and edge detection project in MATLAB**.
-- For GitHub, it is better to rename the script from a TP-style name to something descriptive and portfolio-ready.
-- The code currently contains several independent sections; later, you may refactor them into separate scripts or functions such as `convolution_examples`, `noise_and_denoising`, and `edge_detection_operators`.
-
-## Possible Improvements
-
-- add Canny edge detection for comparison,
-- compare LoG and DoG quantitatively on noisy images,
-- include frequency-domain analysis of the filters,
-- export denoising metrics to a table or CSV,
-- refactor the script into reusable MATLAB functions.
-
-## License
-
-This repository is shared as part of a personal portfolio in digital image processing and computer vision.
